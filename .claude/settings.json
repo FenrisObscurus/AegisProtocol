@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "enabledMcpjsonServers": ["unity"],
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(ls *)",
+      "Bash(find . *)",
+      "Bash(grep *)",
+      "Bash(echo *)",
+      "Bash(jq *)",
+      "Bash(dotnet *)",
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit(Assets/**)",
+      "Edit(Packages/**)",
+      "Edit(ProjectSettings/**)",
+      "Edit(.claude/**)",
+      "Edit(.mcp/**)",
+      "Edit(Docs/**)",
+      "mcp__unity__Unity_GetConsoleLogs",
+      "mcp__unity__Unity_RunCommand",
+      "mcp__unity__Unity_SceneView_CaptureMultiAngleSceneView",
+      "mcp__unity__Unity_Camera_Capture",
+      "mcp__unity__Unity_SceneView_Capture2DScene",
+      "mcp__unity__Unity_AssetGeneration_GetModels"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(del /f *)",
+      "Bash(rmdir /s *)"
+    ]
+  }
+}
